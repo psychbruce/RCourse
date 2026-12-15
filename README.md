@@ -7,27 +7,27 @@
 
 ### 第一模块：入门与筑基（共4周，8学时）
 
-- [第1章：基础入门（4学时）](https://psychbruce.github.io/RCourse/Chap01)（随堂作业1 & 2）
-- [第2章：函数对象（2学时）](https://psychbruce.github.io/RCourse/Chap02)（随堂作业3）
-- [第3章：数据结构（2学时）](https://psychbruce.github.io/RCourse/Chap03)（随堂作业4）
+- [第1章：基础入门（4学时）](https://psychbruce.github.io/RCourse/Chap01)（随堂练习1 & 2）
+- [第2章：函数对象（2学时）](https://psychbruce.github.io/RCourse/Chap02)（随堂练习3）
+- [第3章：数据结构（2学时）](https://psychbruce.github.io/RCourse/Chap03)（随堂练习4）
 
 ### 第二模块：处理与操作（共4周，8学时）
 
-- [第4章：字符处理（2学时）](https://psychbruce.github.io/RCourse/Chap04)（随堂作业5）
-- [第5章：变量计算（2学时）](https://psychbruce.github.io/RCourse/Chap05)（随堂作业6）
+- [第4章：字符处理（2学时）](https://psychbruce.github.io/RCourse/Chap04)（随堂练习5）
+- [第5章：变量计算（2学时）](https://psychbruce.github.io/RCourse/Chap05)（随堂练习6）
 - [第6章：数据操作（4学时）](https://psychbruce.github.io/RCourse/Chap06)（个人阶段作业①）
 
 ### 第三模块：统计与分析（共4周，8学时）
 
-- [第7章：基础统计（2学时）](https://psychbruce.github.io/RCourse/Chap07)（随堂作业7）
-- [第8章：方差分析（2学时）](https://psychbruce.github.io/RCourse/Chap08)（随堂作业8）
+- [第7章：基础统计（2学时）](https://psychbruce.github.io/RCourse/Chap07)（随堂练习7）
+- [第8章：方差分析（2学时）](https://psychbruce.github.io/RCourse/Chap08)（随堂练习8）
 - [第9章：回归分析（4学时）](https://psychbruce.github.io/RCourse/Chap09)（个人阶段作业②）
 
 ### 第四模块：数据可视化（共4周，8学时）
 
-- [第10章：基础绘图（4学时）](https://psychbruce.github.io/RCourse/Chap10)（随堂作业9）
-- [第11章：多图组合（2学时）](https://psychbruce.github.io/RCourse/Chap11)（随堂作业10）
-- [第12章：主题配色（2学时）](https://psychbruce.github.io/RCourse/Chap12)（个人期末大作业）
+- [第10章：基础绘图（4学时）](https://psychbruce.github.io/RCourse/Chap10)（随堂练习9）
+- [第11章：多图组合（2学时）](https://psychbruce.github.io/RCourse/Chap11)（随堂练习10）
+- [第12章：主题配色（2学时）](https://psychbruce.github.io/RCourse/Chap12)（个人期末作业）
 
 ## 温馨提示
 

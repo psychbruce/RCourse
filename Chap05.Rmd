@@ -1,6 +1,6 @@
 ---
 title: "《R语言》第5章：变量计算"
-subtitle: <a href="https://psychbruce.github.io/RCourse/">返回课程主页</a>
+subtitle: <a href="https://baohws.com/RCourse/">返回课程主页</a>
 author: "授课教师：包寒吴霜"
 # date: "`r Sys.Date()`"
 output:
@@ -38,8 +38,8 @@ knitr::opts_chunk$set(
 
 #### 往期要点回顾
 
-- [Chap03 \# 数据框（data frame）](https://psychbruce.github.io/RCourse/Chap03#%E6%95%B0%E6%8D%AE%E6%A1%86data-frame){.uri}
-- [Chap04 \# 字符串处理实战](https://psychbruce.github.io/RCourse/Chap04#%E5%AD%97%E7%AC%A6%E4%B8%B2%E5%A4%84%E7%90%86%E5%AE%9E%E6%88%98){.uri}
+- [Chap03 \# 数据框（data frame）](https://baohws.com/RCourse/Chap03#%E6%95%B0%E6%8D%AE%E6%A1%86data-frame){.uri}
+- [Chap04 \# 字符串处理实战](https://baohws.com/RCourse/Chap04#%E5%AD%97%E7%AC%A6%E4%B8%B2%E5%A4%84%E7%90%86%E5%AE%9E%E6%88%98){.uri}
 
 #### 本章要点目录
 
@@ -301,7 +301,7 @@ str(d.bfi)
 
 作业要求：
 
-- 基于[【作业4】](https://psychbruce.github.io/RCourse/Chap03#%E4%BD%9C%E4%B8%9A4%E6%9C%9F%E6%9C%AB%E8%87%AA%E9%80%89%E5%85%AC%E5%BC%80%E6%95%B0%E6%8D%AE%E5%AF%BC%E5%85%A5)的期末自选公开数据，运用本章所学的变量计算方法，对数据变量进行计算和预处理
+- 基于[【作业4】](https://baohws.com/RCourse/Chap03#%E4%BD%9C%E4%B8%9A4%E6%9C%9F%E6%9C%AB%E8%87%AA%E9%80%89%E5%85%AC%E5%BC%80%E6%95%B0%E6%8D%AE%E5%AF%BC%E5%85%A5)的期末自选公开数据，运用本章所学的变量计算方法，对数据变量进行计算和预处理
   - 请使用`data.table`数据对象类型（而不是`data.frame`）
   - 可选用`data.table`包的`let()`函数或`bruceR`包的`add()`、`added()`函数计算变量
 - 使用R Markdown完成，运行渲染得到本地HTML网页文件
@@ -312,6 +312,6 @@ str(d.bfi)
 
 ------------------------------------------------------------------------
 
-[返回课程主页](https://psychbruce.github.io/RCourse/)
+[返回课程主页](https://baohws.com/RCourse/)
 
 © 包寒吴霜

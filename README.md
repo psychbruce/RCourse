@@ -1,33 +1,31 @@
-# 《R语言》课程大纲与代码文档索引
+# R语言：课程大纲与代码文档索引
 
-💻 [课程大纲 Syllabus](https://psychbruce.github.io/RCourse/Syllabus_R-Programming_BaoHWS.pdf) \| 🌍 [公开数据可选列表](https://docs.qq.com/sheet/DTXNCUWtzWWNuU05Y)\
-🙋‍♀️ [R语言答疑 Q&A](https://psychbruce.notion.site/R-Q-A-34e013131cd9807d9fd9df5280601338) \| 👍 [R课程历年评教](https://psychbruce.notion.site/R-382013131cd980da8f11c6808ce67145)\
-本课程实行“无PPT化”，全部利用代码文档实践学习，建议在电脑端浏览\
-（如果网页加载较慢，建议连接ECNU校园网或[下载GitHub原始文件](https://github.com/psychbruce/RCourse)）
+📆 [课程大纲 Syllabus](https://baohws.com/RCourse/Syllabus_R-Programming_BaoHWS.pdf) \| 📊 [公开数据参考列表](https://docs.qq.com/sheet/DTXNCUWtzWWNuU05Y)\
+🙋 [R语言答疑 Q&A](https://psychbruce.notion.site/R-Q-A-34e013131cd9807d9fd9df5280601338) \| 👍 [R课程历年评教](https://psychbruce.notion.site/R-382013131cd980da8f11c6808ce67145)
 
-### 第一模块：入门与筑基（共4周，8学时）
+### 第一模块：入门与筑基（共4周，8课时）
 
-- [第1章：基础入门（4学时）](https://psychbruce.github.io/RCourse/Chap01)（随堂练习1 & 2）
-- [第2章：函数对象（2学时）](https://psychbruce.github.io/RCourse/Chap02)（随堂练习3）
-- [第3章：数据结构（2学时）](https://psychbruce.github.io/RCourse/Chap03)（随堂练习4）
+- [第1章：基础入门（4课时）](/RCourse/Chap01)（随堂练习1 & 2）
+- [第2章：函数对象（2课时）](/RCourse/Chap02)（随堂练习3）
+- [第3章：数据结构（2课时）](/RCourse/Chap03)（随堂练习4）
 
-### 第二模块：处理与操作（共4周，8学时）
+### 第二模块：处理与操作（共4周，8课时）
 
-- [第4章：字符处理（2学时）](https://psychbruce.github.io/RCourse/Chap04)（随堂练习5）
-- [第5章：变量计算（2学时）](https://psychbruce.github.io/RCourse/Chap05)（随堂练习6）
-- [第6章：数据操作（4学时）](https://psychbruce.github.io/RCourse/Chap06)（个人阶段作业①）
+- [第4章：字符处理（2课时）](/RCourse/Chap04)（随堂练习5）
+- [第5章：变量计算（2课时）](/RCourse/Chap05)（随堂练习6）
+- [第6章：数据操作（4课时）](/RCourse/Chap06)（个人阶段作业①）
 
-### 第三模块：统计与分析（共4周，8学时）
+### 第三模块：统计与分析（共4周，8课时）
 
-- [第7章：基础统计（2学时）](https://psychbruce.github.io/RCourse/Chap07)（随堂练习7）
-- [第8章：方差分析（2学时）](https://psychbruce.github.io/RCourse/Chap08)（随堂练习8）
-- [第9章：回归分析（4学时）](https://psychbruce.github.io/RCourse/Chap09)（个人阶段作业②）
+- [第7章：基础统计（2课时）](/RCourse/Chap07)（随堂练习7）
+- [第8章：方差分析（2课时）](/RCourse/Chap08)（随堂练习8）
+- [第9章：回归分析（4课时）](/RCourse/Chap09)（个人阶段作业②）
 
-### 第四模块：数据可视化（共4周，8学时）
+### 第四模块：数据可视化（共4周，8课时）
 
-- [第10章：基础绘图（4学时）](https://psychbruce.github.io/RCourse/Chap10)（随堂练习9）
-- [第11章：多图组合（2学时）](https://psychbruce.github.io/RCourse/Chap11)（随堂练习10）
-- [第12章：主题配色（2学时）](https://psychbruce.github.io/RCourse/Chap12)（个人期末作业）
+- [第10章：基础绘图（4课时）](/RCourse/Chap10)（随堂练习9）
+- [第11章：多图组合（2课时）](/RCourse/Chap11)（随堂练习10）
+- [第12章：主题配色（2课时）](/RCourse/Chap12)（个人期末作业）
 
 ## 温馨提示
 
@@ -37,7 +35,7 @@
 
 📤 阶段/期末作业提交：在[“超星泛雅”平台](https://ecnu.fanya.chaoxing.com/portal)提交，将Rmd和HTML文件分开上传。
 
-附：[豆瓣电影示例数据(.RData)下载](https://psychbruce.github.io/RCourse/data/douban_movies.RData)
+附：[豆瓣电影示例数据(.RData)下载](/RCourse/data/douban_movies.RData)
 
 ## 课程目标
 
@@ -58,7 +56,7 @@
   - R官网与软件下载：<https://www.r-project.org/>
   - RStudio编辑器下载：<https://posit.co/download/rstudio-desktop/>
   - R包速查参考手册：<https://posit.co/resources/cheatsheets/>
-  - bruceR包在线文档：<https://psychbruce.github.io/bruceR/>
+  - bruceR包在线文档：<https://bruceR.baohws.com/>
   - data.table包在线文档：<https://rdatatable.gitlab.io/data.table/>
   - ggplot2包在线文档：<https://ggplot2.tidyverse.org/>
   - 补充资料
@@ -92,7 +90,7 @@ output:
 ---
 ```
 
-- RmdCSS样式模板：<https://psychbruce.github.io/RCourse/RmdCSSv2.css>
+- RmdCSS样式模板：<https://baohws.com/RCourse/RmdCSSv2.css>
   - 下载：打开链接，另存为文件，放于Rmd文档同级别目录
   - 配置：在Rmd文档模板中配置
     - `css: RmdCSSv2.css`是关键的配置代码，指定本地.css文件

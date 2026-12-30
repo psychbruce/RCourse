@@ -1,6 +1,6 @@
 ---
 title: "《R语言》第10章：基础绘图"
-subtitle: <a href="https://psychbruce.github.io/RCourse/">返回课程主页</a>
+subtitle: <a href="https://baohws.com/RCourse/">返回课程主页</a>
 author: "授课教师：包寒吴霜"
 # date: "`r Sys.Date()`"
 output:
@@ -38,8 +38,8 @@ knitr::opts_chunk$set(
 
 #### 往期要点回顾
 
-- [Chap09 \# 回归模型建立与结果报告](https://psychbruce.github.io/RCourse/Chap09#%E5%9B%9E%E5%BD%92%E6%A8%A1%E5%9E%8B%E5%BB%BA%E7%AB%8B%E4%B8%8E%E7%BB%93%E6%9E%9C%E6%8A%A5%E5%91%8A){.uri}
-- [Chap09 \# 多个模型汇总与表格输出](https://psychbruce.github.io/RCourse/Chap09#%E5%A4%9A%E4%B8%AA%E6%A8%A1%E5%9E%8B%E6%B1%87%E6%80%BB%E4%B8%8E%E8%A1%A8%E6%A0%BC%E8%BE%93%E5%87%BA){.uri}
+- [Chap09 \# 回归模型建立与结果报告](https://baohws.com/RCourse/Chap09#%E5%9B%9E%E5%BD%92%E6%A8%A1%E5%9E%8B%E5%BB%BA%E7%AB%8B%E4%B8%8E%E7%BB%93%E6%9E%9C%E6%8A%A5%E5%91%8A){.uri}
+- [Chap09 \# 多个模型汇总与表格输出](https://baohws.com/RCourse/Chap09#%E5%A4%9A%E4%B8%AA%E6%A8%A1%E5%9E%8B%E6%B1%87%E6%80%BB%E4%B8%8E%E8%A1%A8%E6%A0%BC%E8%BE%93%E5%87%BA){.uri}
 
 #### 本章要点目录
 
@@ -558,6 +558,6 @@ ggplot(data, aes(x=Date, y=Temp.C)) +
 
 ------------------------------------------------------------------------
 
-[返回课程主页](https://psychbruce.github.io/RCourse/)
+[返回课程主页](https://baohws.com/RCourse/)
 
 © 包寒吴霜

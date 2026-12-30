@@ -1,6 +1,6 @@
 ---
 title: "《R语言》第1章：基础入门"
-subtitle: <a href="https://psychbruce.github.io/RCourse/">返回课程主页</a>
+subtitle: <a href="https://baohws.com/RCourse/">返回课程主页</a>
 author: "授课教师：包寒吴霜"
 # date: "`r Sys.Date()`"
 output:
@@ -96,11 +96,11 @@ knitr::opts_chunk$set(
 
 #### 「函数式 + 向量化 + 管道流」编程理念⭐️
 
-- 一套复杂流程，应集成为一个[函数（function）](https://psychbruce.github.io/RCourse/Chap02#r%E5%87%BD%E6%95%B0%E4%BD%BF%E7%94%A8%E4%B8%8E%E5%8F%82%E6%95%B0%E8%AE%BE%E7%BD%AE)，避免复制粘贴很多遍
+- 一套复杂流程，应集成为一个[函数（function）](https://baohws.com/RCourse/Chap02#r%E5%87%BD%E6%95%B0%E4%BD%BF%E7%94%A8%E4%B8%8E%E5%8F%82%E6%95%B0%E8%AE%BE%E7%BD%AE)，避免复制粘贴很多遍
   - 函数 = 一组程序的标准化流程 + 灵活的参数设置
 - 一个问题的解决方法不是唯一的，需要考虑简洁性和易读性
   - 向量化批处理 \> for循环
-  - [管道操作符](https://psychbruce.github.io/RCourse/Chap02#%E7%9F%A5%E8%AF%86%E7%82%B9%E7%AE%A1%E9%81%93%E6%93%8D%E4%BD%9C%E7%AC%A6)步步拆解 \> 多个函数层层嵌套
+  - [管道操作符](https://baohws.com/RCourse/Chap02#%E7%9F%A5%E8%AF%86%E7%82%B9%E7%AE%A1%E9%81%93%E6%93%8D%E4%BD%9C%E7%AC%A6)步步拆解 \> 多个函数层层嵌套
 
 #### 全面了解选择最优R包
 
@@ -220,7 +220,7 @@ sqrt(2)
 - `tidyverse`开发者：Hadley Wickham（首发于2016年）
   - 综合工具箱：**数据处理与可视化**功能集合
 
-[![](https://img.shields.io/badge/R_package-bruceR-purple)](https://psychbruce.github.io/bruceR/) [![CRAN-Version](https://www.r-pkg.org/badges/version/bruceR?color=blue)](https://CRAN.R-project.org/package=bruceR) [![CRAN-Downloads](https://cranlogs.r-pkg.org/badges/grand-total/bruceR)](https://CRAN.R-project.org/package=bruceR)
+[![](https://img.shields.io/badge/R_package-bruceR-purple)](https://brucer.baohws.com) [![CRAN-Version](https://www.r-pkg.org/badges/version/bruceR?color=blue)](https://CRAN.R-project.org/package=bruceR) [![CRAN-Downloads](https://cranlogs.r-pkg.org/badges/grand-total/bruceR)](https://CRAN.R-project.org/package=bruceR)
 
 - `bruceR`开发者：Han Wu Shuang Bao（首发于2021年）
   - 综合工具箱：**统计分析与结果汇报**功能集合（面向心理学与社会科学）
@@ -689,6 +689,6 @@ output:
 
 ------------------------------------------------------------------------
 
-[返回课程主页](https://psychbruce.github.io/RCourse/)
+[返回课程主页](https://baohws.com/RCourse/)
 
 © 包寒吴霜

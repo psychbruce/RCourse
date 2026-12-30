@@ -1,6 +1,6 @@
 ---
 title: "《R语言》第4章：字符处理"
-subtitle: <a href="https://psychbruce.github.io/RCourse/">返回课程主页</a>
+subtitle: <a href="https://baohws.com/RCourse/">返回课程主页</a>
 author: "授课教师：包寒吴霜"
 # date: "`r Sys.Date()`"
 output:
@@ -38,8 +38,8 @@ knitr::opts_chunk$set(
 
 #### 往期要点回顾
 
-- [Chap03 \# 数据框（data frame）](https://psychbruce.github.io/RCourse/Chap03#%E6%95%B0%E6%8D%AE%E6%A1%86data-frame){.uri}
-- [Chap03 \# “一站式”数据导入导出](https://psychbruce.github.io/RCourse/Chap03#%E5%A4%96%E9%83%A8%E6%95%B0%E6%8D%AE%E5%AF%BC%E5%85%A5%E5%AF%BC%E5%87%BA){.uri}
+- [Chap03 \# 数据框（data frame）](https://baohws.com/RCourse/Chap03#%E6%95%B0%E6%8D%AE%E6%A1%86data-frame){.uri}
+- [Chap03 \# “一站式”数据导入导出](https://baohws.com/RCourse/Chap03#%E5%A4%96%E9%83%A8%E6%95%B0%E6%8D%AE%E5%AF%BC%E5%85%A5%E5%AF%BC%E5%87%BA){.uri}
 
 #### 本章要点目录
 
@@ -240,63 +240,60 @@ str_extract_all(text, "(?<!SPSS)\\d{2}")  # 前向否定预查
 
 #### 【实践4】字符串综合处理 {#实践4字符串综合处理}
 
-- 课程回顾：[Chap03 \# 静态网页解析](https://psychbruce.github.io/RCourse/Chap03#%E5%AE%9E%E8%B7%B55%E9%9D%99%E6%80%81%E7%BD%91%E9%A1%B5%E8%A7%A3%E6%9E%90){.uri}
-- 网页素材：[华东师范大学心理与认知科学学院“师资队伍”](https://psy.ecnu.edu.cn/17437/list.htm){.uri}
+- 课程回顾：[Chap03 \# 静态网页解析](https://baohws.com/RCourse/Chap03#%E5%AE%9E%E8%B7%B55%E9%9D%99%E6%80%81%E7%BD%91%E9%A1%B5%E8%A7%A3%E6%9E%90){.uri}
+- 网页素材：[《心理学报》2027年第1期](https://journal.psych.ac.cn/xlxb/CN/volumn/volumn_435.shtml){.uri}
 
 ```{r}
 ## 数据采集
 ## 已加载rvest包：library(rvest)
-url = "https://psy.ecnu.edu.cn/17437/list.htm"  # 学院师资队伍页面
+url = "https://journal.psych.ac.cn/xlxb/CN/volumn/volumn_435.shtml"  # 网页链接
 xml = url %>% read_html()  # 读取网页所有信息
 xml
 
-## 字符串处理（1）：院系名称
-menu = xml %>% html_elements(".column-item-link .column-name") %>% html_text2()
-menu
+volumn = xml %>% html_element(".date") %>% html_text2()
+volumn
+volumn = volumn %>%
+  str_trim() %>%
+  str_replace_all("\\s{2,}", "|")
+volumn
 
-str_subset(menu, "系")
-str_subset(menu, "系$")
-str_subset(menu, ".*系$")
-str_subset(menu, ".*(?=系$)")  # 只是取子集，并不能预查提取
-str_extract(menu, ".*(?=系$)")  # 真正的预查提取
-str_extract(menu, ".*(?=系$)") %>% na.omit()  # 移除缺失值NA
-
-## 字符串处理（2）：人才计划
-title = xml %>% html_elements(".subcolumn-name") %>% html_text2()
+title = xml %>% html_elements(".txt_biaoti") %>% html_text2()
 title
-str_subset(title, "人才")
-str_subset(title, "人才$")
-str_subset(title, "上海市.*")
-str_subset(title, "^上海市")
-str_extract(title, "(?<=^上海市).*(?=学者$|计划$)") %>% na.omit()
+title = title %>%
+  str_replace_all("\\?", "？") %>%
+  str_replace_all(":", "：") %>%
+  str_remove_all("[\\s\\*\"“”/\\\\]")
+title
 
-## 字符串处理（3）：教师姓名
-name = xml %>% html_elements(".column-news-title") %>% html_text2()
-name
+author = xml %>% html_elements(".abs_zuozhe") %>% html_text2()
+author
+author = author %>%
+  str_replace_all("[,;，；]|\\s{2,}", " ")
+author
 
-table(name)
-unique(name)
+info = xml %>% html_elements(".abs_njq") %>% html_text2()
+info
+info = info %>%
+  str_trim() %>%
+  str_replace_all("\\s{2,}", " ")
+info
 
-name %>% unique() %>% sort()
-name %>% unique() %>% sort() %>% str_remove_all("博士|\\s")
+year = volumn %>% str_sub(1, 4) %>% as.integer()
+year
 
-name %>%
-  unique() %>%
-  sort() %>%
-  str_remove_all("博士|\\s") %>%
-  str_subset("宁")
+issue = volumn %>% str_extract("(?<=第).{1,2}(?=期)") %>%
+  as.integer()
+issue
 
-name %>%
-  unique() %>%
-  sort() %>%
-  str_remove_all("博士|\\s") %>%
-  str_subset("^赵|^钱|^孙|^李")  # 赵钱孙李，周吴郑王
-
-name %>%
-  unique() %>%
-  sort() %>%
-  str_remove_all("博士|\\s") %>%
-  str_subset("^[周吴郑王]")  # 赵钱孙李，周吴郑王
+data = data.frame(
+  year = year,
+  issue = issue,
+  title = title,
+  author = author,
+  info = info
+)
+data
+knitr::kable(data)
 
 ## 补充：字符向量 vs. 固定位置字符提取
 "Psychology"[1]  # 长度为1的字符向量，[1]仍然是字符串，而不是第1个字母
@@ -304,11 +301,11 @@ str_sub("Psychology", 1, 1)  # 提取第1个字母
 str_sub("Psychology", 1, 5)  # 提取第1~5个字母
 ```
 
-- [豆瓣电影示例数据(.RData)](https://psychbruce.github.io/RCourse/data/douban_movies.RData)
+- [豆瓣电影示例数据(.RData)](https://baohws.com/RCourse/data/douban_movies.RData)
 
 ```{r, eval=FALSE, warning=FALSE}
 ## 导入在线数据（douban_movies.RData）
-data = import("https://psychbruce.github.io/RCourse/data/douban_movies.RData")
+data = import("https://baohws.com/RCourse/data/douban_movies.RData")
 dt = as.data.table(data)
 ```
 
@@ -360,6 +357,6 @@ stringr::fruit
 
 ------------------------------------------------------------------------
 
-[返回课程主页](https://psychbruce.github.io/RCourse/)
+[返回课程主页](https://baohws.com/RCourse/)
 
 © 包寒吴霜

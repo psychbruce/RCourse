@@ -1,6 +1,6 @@
 ---
 title: "《R语言》第9章：回归分析"
-subtitle: <a href="https://psychbruce.github.io/RCourse/">返回课程主页</a>
+subtitle: <a href="https://baohws.com/RCourse/">返回课程主页</a>
 author: "授课教师：包寒吴霜"
 # date: "`r Sys.Date()`"
 output:
@@ -38,8 +38,8 @@ knitr::opts_chunk$set(
 
 #### 往期要点回顾
 
-- [Chap08 \# 多因素方差分析](https://psychbruce.github.io/RCourse/Chap08#%E5%A4%9A%E5%9B%A0%E7%B4%A0%E6%96%B9%E5%B7%AE%E5%88%86%E6%9E%90){.uri}
-- [Chap08 \# 简单效应检验与多重比较](https://psychbruce.github.io/RCourse/Chap08#%E7%AE%80%E5%8D%95%E6%95%88%E5%BA%94%E6%A3%80%E9%AA%8C%E4%B8%8E%E5%A4%9A%E9%87%8D%E6%AF%94%E8%BE%83){.uri}
+- [Chap08 \# 多因素方差分析](https://baohws.com/RCourse/Chap08#%E5%A4%9A%E5%9B%A0%E7%B4%A0%E6%96%B9%E5%B7%AE%E5%88%86%E6%9E%90){.uri}
+- [Chap08 \# 简单效应检验与多重比较](https://baohws.com/RCourse/Chap08#%E7%AE%80%E5%8D%95%E6%95%88%E5%BA%94%E6%A3%80%E9%AA%8C%E4%B8%8E%E5%A4%9A%E9%87%8D%E6%AF%94%E8%BE%83){.uri}
 
 #### 本章要点目录
 
@@ -257,7 +257,7 @@ EMMEANS(m, "A", by="B")
 
 #### 【实践5】如何让回归分析交互作用中的斜率具有“主效应”含义？ {#实践5如何让回归分析交互作用中的斜率具有主效应含义}
 
-- 变量中心化（[Chap05](https://psychbruce.github.io/RCourse/Chap05#%E5%8F%98%E9%87%8F%E4%B8%AD%E5%BF%83%E5%8C%96%E4%B8%8E%E6%A0%87%E5%87%86%E5%8C%96){.uri}）：使新变量（B'）取0等价于原变量（B）取均值
+- 变量中心化（[Chap05](https://baohws.com/RCourse/Chap05#%E5%8F%98%E9%87%8F%E4%B8%AD%E5%BF%83%E5%8C%96%E4%B8%8E%E6%A0%87%E5%87%86%E5%8C%96){.uri}）：使新变量（B'）取0等价于原变量（B）取均值
   - 中心化消除了“边际效应”与“条件效应”之间的偏差
     - 边际效应（主效应）= 条件效应（一阶斜率）+ 交互效应 × 调节变量均值
     - $\text{Main Effect}_X = b_{X_{Marginal}} = b_{X_{Conditional}} + b_{X*M_{Interaction}} \bar{M}$
@@ -378,7 +378,7 @@ tab_model(m1, m2, m3, m4, model,
 #### 【实践8】基于PROCESS()函数的调节效应与简单斜率分析 {#实践8基于process函数的调节效应与简单斜率分析}
 
 - `bruceR`包`PROCESS()`函数：中介与调节效应分析多功能“一站式”函数
-  - [`PROCESS()`函数帮助文档](https://psychbruce.github.io/bruceR/reference/PROCESS.html){.uri}
+  - [`PROCESS()`函数帮助文档](https://brucer.baohws.com/reference/PROCESS.html){.uri}
   - [`PROCESS()`函数轻松实现中介效应和调节效应分析 - 知乎文章](https://zhuanlan.zhihu.com/p/376007591){.uri}
 - 调节效应 = 交互作用
   - 调节效应本质上就是交互作用，只是明确了交互项中的哪个变量是**调节变量（moderator）**
@@ -486,6 +486,6 @@ unlink("Models.doc")
 
 ------------------------------------------------------------------------
 
-[返回课程主页](https://psychbruce.github.io/RCourse/)
+[返回课程主页](https://baohws.com/RCourse/)
 
 © 包寒吴霜

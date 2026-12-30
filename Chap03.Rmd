@@ -1,6 +1,6 @@
 ---
 title: "《R语言》第3章：数据结构"
-subtitle: <a href="https://psychbruce.github.io/RCourse/">返回课程主页</a>
+subtitle: <a href="https://baohws.com/RCourse/">返回课程主页</a>
 author: "授课教师：包寒吴霜"
 # date: "`r Sys.Date()`"
 output:
@@ -38,7 +38,7 @@ knitr::opts_chunk$set(
 
 #### 往期要点回顾
 
-- [Chap02 \# R对象类型（向量、列表）](https://psychbruce.github.io/RCourse/Chap02#%E7%9F%A5%E8%AF%86%E7%82%B9r%E5%AF%B9%E8%B1%A1%E4%B8%8E%E5%87%BD%E6%95%B0){.uri}
+- [Chap02 \# R对象类型（向量、列表）](https://baohws.com/RCourse/Chap02#%E7%9F%A5%E8%AF%86%E7%82%B9r%E5%AF%B9%E8%B1%A1%E4%B8%8E%E5%87%BD%E6%95%B0){.uri}
 
 #### 本章要点目录
 
@@ -169,7 +169,7 @@ d.d2  # 变量名已修改
 
 #### 【探索发现】数据框（data.frame）和数据表（data.table）对比 {#探索发现数据框data.frame和数据表data.table对比}
 
-- [第6章](https://psychbruce.github.io/RCourse/Chap06)将会系统学习一种**先进、高效、简约**的数据表类型（data.table）
+- [第6章](https://baohws.com/RCourse/Chap06)将会系统学习一种**先进、高效、简约**的数据表类型（data.table）
 
 ![](images/clipboard-1700157780.png)
 
@@ -181,12 +181,12 @@ d.d2  # 变量名已修改
   - 根据文件后缀名，全自动选择最优导入导出方式，不再需要记住大量的`read_xxx()`函数，节省时间，提升效率！
     - 细节可查阅帮助文档
 - `import()`帮助文档
-  - <https://psychbruce.github.io/bruceR/reference/import.html>
+  - <https://brucer.baohws.com/reference/import.html>
 
 ![](images/clipboard-1176802563.png)
 
 - `export()`帮助文档
-  - <https://psychbruce.github.io/bruceR/reference/export.html>
+  - <https://brucer.baohws.com/reference/export.html>
 
 ![](images/clipboard-1921287260.png)
 
@@ -279,7 +279,7 @@ unlink(c("data.csv", "data.sav", "data.xlsx", "data_named.xlsx",
 
 ```{r, eval=FALSE, warning=FALSE}
 ## 导入在线数据（douban_movies.RData）
-data = import("https://psychbruce.github.io/RCourse/data/douban_movies.RData")
+data = import("https://baohws.com/RCourse/data/douban_movies.RData")
 # View(data)
 ```
 
@@ -302,8 +302,8 @@ data = import("https://psychbruce.github.io/RCourse/data/douban_movies.RData")
 
 #### 【实践5】静态网页解析 {#实践5静态网页解析}
 
-- 静态网页示例：华东师范大学心理与认知科学学院“师资队伍”页面
-  - 点击查看网页内容：<https://psy.ecnu.edu.cn/17437/list.htm>
+- 静态网页示例：《心理学报》2027年第1期目录
+  - 点击查看网页内容：<https://journal.psych.ac.cn/xlxb/CN/volumn/volumn_435.shtml>
 - 网页元素提取：CSS选择代码
   - CSS选择代码定义了用于精准定位HTML元素的基本模式，可简洁描述想要提取的元素
   - [**SelectorGadget**](javascript:(function()%7Bvar%20s=document.createElement('div');s.innerHTML='Loading...';s.style.color='black';s.style.padding='20px';s.style.position='fixed';s.style.zIndex='9999';s.style.fontSize='3.0em';s.style.border='2px%20solid%20black';s.style.right='40px';s.style.top='40px';s.setAttribute('class','selector_gadget_loading');s.style.background='white';document.body.appendChild(s);s=document.createElement('script');s.setAttribute('type','text/javascript');s.setAttribute('src','https://dv0akt2986vzh.cloudfront.net/unstable/lib/selectorgadget.js');document.body.appendChild(s);%7D)();)**（将这个超链接拖拽到你的浏览器书签栏，即可使用）**
@@ -312,12 +312,12 @@ data = import("https://psychbruce.github.io/RCourse/data/douban_movies.RData")
 ```{r}
 library(rvest)
 
-url = "https://psy.ecnu.edu.cn/17437/list.htm"  # 网页链接
+url = "https://journal.psych.ac.cn/xlxb/CN/volumn/volumn_435.shtml"  # 网页链接
 xml = url %>% read_html()  # 读取网页所有信息
 
-xml %>% html_elements(".column-item-link .column-name") %>% html_text2()
-xml %>% html_elements(".subcolumn-name") %>% html_text2()
-xml %>% html_elements(".column-news-title") %>% html_text2()
+xml %>% html_elements(".txt_biaoti") %>% html_text2()
+xml %>% html_elements(".abs_zuozhe") %>% html_text2()
+xml %>% html_elements(".abs_njq") %>% html_text2()
 ```
 
 # 【作业4】期末自选公开数据导入
@@ -336,6 +336,6 @@ xml %>% html_elements(".column-news-title") %>% html_text2()
 
 ------------------------------------------------------------------------
 
-[返回课程主页](https://psychbruce.github.io/RCourse/)
+[返回课程主页](https://baohws.com/RCourse/)
 
 © 包寒吴霜

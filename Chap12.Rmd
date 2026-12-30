@@ -1,6 +1,6 @@
 ---
 title: "《R语言》第12章：主题配色"
-subtitle: <a href="https://psychbruce.github.io/RCourse/">返回课程主页</a>
+subtitle: <a href="https://baohws.com/RCourse/">返回课程主页</a>
 author: "授课教师：包寒吴霜"
 # date: "`r Sys.Date()`"
 output:
@@ -38,9 +38,9 @@ knitr::opts_chunk$set(
 
 #### 往期要点回顾
 
-- [Chap11 \# 分面小图](https://psychbruce.github.io/RCourse/Chap11#%E5%88%86%E9%9D%A2%E5%B0%8F%E5%9B%BE){.uri}
-- [Chap11 \# 多图组合](https://psychbruce.github.io/RCourse/Chap11#%E5%A4%9A%E5%9B%BE%E7%BB%84%E5%90%88){.uri}
-- [Chap11 \# 图形文件保存](https://psychbruce.github.io/RCourse/Chap11#%E5%9B%BE%E5%BD%A2%E6%96%87%E4%BB%B6%E4%BF%9D%E5%AD%98){.uri}
+- [Chap11 \# 分面小图](https://baohws.com/RCourse/Chap11#%E5%88%86%E9%9D%A2%E5%B0%8F%E5%9B%BE){.uri}
+- [Chap11 \# 多图组合](https://baohws.com/RCourse/Chap11#%E5%A4%9A%E5%9B%BE%E7%BB%84%E5%90%88){.uri}
+- [Chap11 \# 图形文件保存](https://baohws.com/RCourse/Chap11#%E5%9B%BE%E5%BD%A2%E6%96%87%E4%BB%B6%E4%BF%9D%E5%AD%98){.uri}
 
 #### 本章要点目录
 
@@ -207,7 +207,7 @@ p1 + theme_bruce()  # bruceR主题
 
 ## 课程期末总复习
 
-- [课程大纲与学习目标回顾](https://psychbruce.github.io/RCourse/Syllabus_R-Programming_BaoHWS.pdf)
+- [课程大纲与学习目标回顾](https://baohws.com/RCourse/Syllabus_R-Programming_BaoHWS.pdf)
 
 ## 个性化答疑辅导
 
@@ -230,6 +230,6 @@ p1 + theme_bruce()  # bruceR主题
 
 ------------------------------------------------------------------------
 
-[返回课程主页](https://psychbruce.github.io/RCourse/)
+[返回课程主页](https://baohws.com/RCourse/)
 
 © 包寒吴霜

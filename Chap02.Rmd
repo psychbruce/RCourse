@@ -1,6 +1,6 @@
 ---
 title: "《R语言》第2章：函数对象"
-subtitle: <a href="https://psychbruce.github.io/RCourse/">返回课程主页</a>
+subtitle: <a href="https://baohws.com/RCourse/">返回课程主页</a>
 author: "授课教师：包寒吴霜"
 # date: "`r Sys.Date()`"
 output:
@@ -38,7 +38,7 @@ knitr::opts_chunk$set(
 
 #### 往期要点回顾
 
-- [Chap01 \# R包安装与管理](https://psychbruce.github.io/RCourse/Chap01#r%E5%8C%85%E5%AE%89%E8%A3%85%E4%B8%8E%E7%AE%A1%E7%90%86){.uri}
+- [Chap01 \# R包安装与管理](https://baohws.com/RCourse/Chap01#r%E5%8C%85%E5%AE%89%E8%A3%85%E4%B8%8E%E7%AE%A1%E7%90%86){.uri}
 
 #### 本章要点目录
 
@@ -636,6 +636,6 @@ for (x in 1:5) {
 
 ------------------------------------------------------------------------
 
-[返回课程主页](https://psychbruce.github.io/RCourse/)
+[返回课程主页](https://baohws.com/RCourse/)
 
 © 包寒吴霜

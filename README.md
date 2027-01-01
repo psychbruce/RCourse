@@ -94,3 +94,7 @@ output:
   - 下载：打开链接，另存为文件，放于Rmd文档同级别目录
   - 配置：在Rmd文档模板中配置
     - `css: RmdCSSv2.css`是关键的配置代码，指定本地.css文件
+
+☑️ 分享本课程网站：
+
+![](img/RCourse-BaoHWS.png)
